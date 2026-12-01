@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luahelenammc/Moon-Agentic/blob/main/contracts/composition.schema.json",
+  "title": "Federation composition reference",
+  "type": "object",
+  "required": [
+    "contract",
+    "mission_ref",
+    "origin_root_ref",
+    "source_revision",
+    "checkpoint_ref",
+    "compatibility",
+    "transport_observed"
+  ],
+  "properties": {
+    "contract": {
+      "const": "agentic-governance/1"
+    },
+    "mission_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin_root_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checkpoint_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "compatibility": {
+      "enum": [
+        "PARTIAL",
+        "CONFIRMED",
+        "PEER_UNAVAILABLE",
+        "CONTRACT_INCOMPATIBLE"
+      ]
+    },
+    "transport_observed": {
+      "type": "boolean"
+    },
+    "grant_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "disposition": {
+      "enum": [
+        "READY",
+        "HOLD",
+        "BLOCKED",
+        "RETURNED",
+        "ACCEPTED",
+        "CLOSED"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,10 @@
+{
+  "contract": "agentic-governance/1",
+  "mission_ref": "synthetic-mission",
+  "origin_root_ref": "synthetic-root",
+  "source_revision": "synthetic-rev",
+  "checkpoint_ref": "synthetic-checkpoint",
+  "compatibility": "PARTIAL",
+  "transport_observed": false,
+  "disposition": "HOLD"
+}

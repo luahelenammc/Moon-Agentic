@@ -1,0 +1,103 @@
+{
+  "project_id": "federated-agentic-governance",
+  "creator": "Lua Helena Moon Martins Cardoso (Moon)",
+  "ai_assisted_coauthor": "Áurion",
+  "origins": [
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/FEDERATED_AGENTIC_CONTINUITY.md"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/COMMUNICATION_AND_RETURN_BUS.md"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/ACCOUNTABILITY_AND_CONFIGURATION.md"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/FEDERATION_BOOTSTRAP.md"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/VALIDATION_MATRIX.md"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/contracts/mission-envelope.schema.json"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/contracts/agent-registry.schema.json"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/examples/federation/synthetic-packets.json"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/examples/federation/synthetic-registry.json"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/examples/federation/synthetic-return.json"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "agentic/federation.json"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "LICENSES/CC-BY-4.0.txt"
+    },
+    {
+      "repository": "luahelenammc/Moon-Source",
+      "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
+      "path": "LICENSES/Apache-2.0.txt"
+    },
+    {
+      "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
+      "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
+      "path": "agentic/RESOURCE_CONTROLLER_AND_ROUTING.md"
+    },
+    {
+      "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
+      "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
+      "path": "agentic/DUAL_YIELD_GOVERNANCE.md"
+    },
+    {
+      "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
+      "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
+      "path": "agentic/contracts/resource-grant.schema.json"
+    },
+    {
+      "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
+      "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
+      "path": "agentic/examples/dual-yield/synthetic-pool.json"
+    },
+    {
+      "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
+      "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
+      "path": "agentic/federation.json"
+    },
+    {
+      "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
+      "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
+      "path": "agentic/COMPATIBILITY_RECEIPT.md"
+    }
+  ],
+  "migration": "Foundation candidate; imported docs adapted, schemas and fixtures read-only snapshots; origin bodies retain authority until cutover."
+}
