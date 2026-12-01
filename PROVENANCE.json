@@ -6,97 +6,116 @@
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/FEDERATED_AGENTIC_CONTINUITY.md"
+      "path": "agentic/FEDERATED_AGENTIC_CONTINUITY.md",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/COMMUNICATION_AND_RETURN_BUS.md"
+      "path": "agentic/COMMUNICATION_AND_RETURN_BUS.md",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/ACCOUNTABILITY_AND_CONFIGURATION.md"
+      "path": "agentic/ACCOUNTABILITY_AND_CONFIGURATION.md",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/FEDERATION_BOOTSTRAP.md"
+      "path": "agentic/FEDERATION_BOOTSTRAP.md",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/VALIDATION_MATRIX.md"
+      "path": "agentic/VALIDATION_MATRIX.md",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/contracts/mission-envelope.schema.json"
+      "path": "agentic/contracts/mission-envelope.schema.json",
+      "license": "Apache-2.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/contracts/agent-registry.schema.json"
+      "path": "agentic/contracts/agent-registry.schema.json",
+      "license": "Apache-2.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/examples/federation/synthetic-packets.json"
+      "path": "agentic/examples/federation/synthetic-packets.json",
+      "license": "Apache-2.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/examples/federation/synthetic-registry.json"
+      "path": "agentic/examples/federation/synthetic-registry.json",
+      "license": "Apache-2.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/examples/federation/synthetic-return.json"
+      "path": "agentic/examples/federation/synthetic-return.json",
+      "license": "Apache-2.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "agentic/federation.json"
+      "path": "agentic/federation.json",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "LICENSES/CC-BY-4.0.txt"
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "license": "verbatim license text"
     },
     {
       "repository": "luahelenammc/Moon-Source",
       "commit": "21d8582dad1a85e04a8d5ed86153d104db2287b0",
-      "path": "LICENSES/Apache-2.0.txt"
+      "path": "LICENSES/Apache-2.0.txt",
+      "license": "verbatim license text"
     },
     {
       "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
       "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
-      "path": "agentic/RESOURCE_CONTROLLER_AND_ROUTING.md"
+      "path": "agentic/RESOURCE_CONTROLLER_AND_ROUTING.md",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
       "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
-      "path": "agentic/DUAL_YIELD_GOVERNANCE.md"
+      "path": "agentic/DUAL_YIELD_GOVERNANCE.md",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
       "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
-      "path": "agentic/contracts/resource-grant.schema.json"
+      "path": "agentic/contracts/resource-grant.schema.json",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
       "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
-      "path": "agentic/examples/dual-yield/synthetic-pool.json"
+      "path": "agentic/examples/dual-yield/synthetic-pool.json",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
       "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
-      "path": "agentic/federation.json"
+      "path": "agentic/federation.json",
+      "license": "CC-BY-4.0"
     },
     {
       "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
       "commit": "6fe12dcb579556e875817aadc13e120f144f5224",
-      "path": "agentic/COMPATIBILITY_RECEIPT.md"
+      "path": "agentic/COMPATIBILITY_RECEIPT.md",
+      "license": "CC-BY-4.0"
     }
   ],
   "migration": "Foundation candidate; imported docs adapted, schemas and fixtures read-only snapshots; origin bodies retain authority until cutover."

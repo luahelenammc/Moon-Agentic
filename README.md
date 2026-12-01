@@ -23,7 +23,7 @@ Use the smallest sufficient method. No compulsory stack. Neither a registry nor 
 
 ## Distribution
 
-[Repository ZIP](https://github.com/luahelenammc/Moon-Agentic/archive/refs/heads/main.zip) for offline inspection; deterministic method and skill archives can be built with `python scripts/build_packages.py`. A generated skill is not automatically installed.
+[Repository ZIP](https://github.com/luahelenammc/Moon-Agentic/archive/refs/heads/main.zip) for offline inspection; [Method ZIP](downloads/moon-agentic-method.zip) · [Skill ZIP](downloads/moon-agentic-skill.zip) · [SHA-256 checksums](downloads/SHA256SUMS). Rebuild with `python scripts/build_packages.py`. A generated skill is not automatically installed.
 
 ## Authorship
 

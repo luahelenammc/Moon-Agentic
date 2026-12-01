@@ -1,6 +1,7 @@
-<!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
-<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+# Public distributions
 
-# Distributions
+- [Method ZIP](moon-agentic-method.zip): offline public method and contract snapshots.
+- [Skill ZIP](moon-agentic-skill.zip): optional Agent Skill and offline references.
+- [SHA-256 checksums](SHA256SUMS).
 
-Run `python scripts/build_packages.py` to generate deterministic method and skill ZIPs. A skill is an optional offline distribution, not a runtime or automatic installation. Until a build is published and verified, do not claim a downloadable release exists.
+Build with `python scripts/build_packages.py`; verify tracked packages with `python scripts/build_packages.py --check`. Neither archive installs a runtime or enables permissions.

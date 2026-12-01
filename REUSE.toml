@@ -1,0 +1,13 @@
+version = 1
+
+[[annotations]]
+path = ["*.md", "**/*.md", "NOTICE", "PROVENANCE.json", "registry/*.json", "contracts/composition.schema.json", "examples/composition.json", "contracts/imports/resource-grant.schema.json", "examples/imported/synthetic-pool.json", "downloads/*", "REUSE.toml", ".gitignore"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Lua Helena Moon Martins Cardoso (Moon)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["contracts/imports/mission-envelope.schema.json", "contracts/imports/agent-registry.schema.json", "examples/imported/synthetic-packets.json", "examples/imported/synthetic-registry.json", "examples/imported/synthetic-return.json", "scripts/*.py", "tests/*.py", ".github/workflows/*.yml"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Lua Helena Moon Martins Cardoso (Moon)"
+SPDX-License-Identifier = "Apache-2.0"
