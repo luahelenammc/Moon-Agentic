@@ -8,6 +8,9 @@ def validate():
     assert m["project_id"]=="federated-agentic-governance"
     assert m["contract_versions"]==["agentic-governance/1"]
     assert m["compatibility_status"]=="PARTIAL"
+    assert m["succession"]["id"]=="moon-agentic-composition-succession/1"
+    assert m["succession"]["activation"]=="both_origin_manifests_publish_matching_marker"
+    assert len(m["succession"]["origin_manifests"])==2
     assert set(x["id"] for x in m["imports"])=={"mission-envelope","agent-registry","resource-grant"}
     for x in m["imports"]:
         raw=(ROOT/x["path"]).read_bytes()
@@ -29,3 +32,7 @@ def gate(record):
 if __name__=="__main__":
     validate()
     print("Offline contract snapshots and conservative gate: PASS")
+
+def succession_ready(source, aop):
+    expected = load('registry/federation.json')['succession']['id']
+    return all(x.get('composition_succession', {}).get('id') == expected for x in (source, aop))

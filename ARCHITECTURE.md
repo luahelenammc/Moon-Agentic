@@ -13,6 +13,6 @@ The Moon Source Governance Architecture is a methodological family, not a compul
 
 Moon Cortex and PRISMA remain independently usable complementary architectures. Discovery belongs to the Cortex atlas, not to a new global controller.
 
-The three imported schemas retain their existing owner, identifier, version and digest. Moon Agentic adds a composition contract, not a replacement envelope, registry, or grant. Source owns continuity and transport semantics; AOP owns grants and routing. Fleet-level procedures reside here after migration. Canonical method links point to owners; pinned bytes are reference snapshots, never editable authority.
+The three imported schemas retain their existing owner, identifier, version and digest. Moon Agentic adds a composition contract, not a replacement envelope, registry, or grant. Source owns continuity and transport semantics; AOP owns grants and routing. Fleet-level procedures reside here once both origin manifests publish the same composition succession marker; the origin schema owners and standalone methods never move. Canonical method links point to owners; pinned bytes are reference snapshots, never editable authority.
 
 Data flow: source mandate → envelope → authorized route and optional ARG grant → actual host execution → return evidence → originating root acceptance → source readback and independent economic reconciliation. No automatic execution or permission follows from the diagram.

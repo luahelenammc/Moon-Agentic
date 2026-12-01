@@ -10,3 +10,7 @@ The fleet coordinator supplies eligible task metadata and source-owned mission r
 A routing failure preserves mandate, accepted artifacts, source revision and checkpoint; a newly observed and authorized route may be proposed. Reconcile prior in-flight effects before rerouting. If the primary already succeeded use NO_DISPATCH. No trigger or resource admission follows from a packet.
 
 Fleet rollout is owned here at the composition layer; AOP retains its economic and execution rules. See [accountability and configuration](ACCOUNTABILITY_AND_CONFIGURATION.md).
+
+## Fleet policy boundary
+
+The federation owns the coordination of a proposed rollout, per-agent install receipts and reconciliation. AOP owns routing, fallback, resource governance and its ledger; it must never be read as a second fleet authority. Configuration rollout details live in [Accountability and Configuration](ACCOUNTABILITY_AND_CONFIGURATION.md). Retain manual pauses and never infer execution or effectiveness from configuration readback.

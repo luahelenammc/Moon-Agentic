@@ -37,4 +37,4 @@ An installed configuration does not demonstrate longitudinal effectiveness, savi
 
 Use stable task-unit identity and explicit priority/risk/deadline/impact, interruption reason, current route and checkpoint. Preserve the cursor until the originating root verifies a valid disposition. Do not use an iteration counter as a substitute for a stable cursor, and do not invent backlog to justify a scheduled run.
 
-> Migration candidate: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/ACCOUNTABILITY_AND_CONFIGURATION.md). This composition projection becomes authoritative only after coordinated cutover; Source retains individual continuity and schema authority.
+> Lineage: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/ACCOUNTABILITY_AND_CONFIGURATION.md). The composition method belongs to Moon Agentic under the coordinated succession contract; Source retains individual continuity and schema authority.

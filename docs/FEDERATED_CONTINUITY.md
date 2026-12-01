@@ -35,6 +35,6 @@ If the AOP peer is absent, stale, or contract-incompatible, the Source organ rem
 
 Return an idempotent receipt linked to the mission, source revision, checkpoint, and evidence class. Keep executor claim, provider readback, independent readback, and synthetic test evidence distinguishable. A receipt reports a state; it does not accept its own work. The originating Control Root performs postflight, compares actual source and workspace revisions, resolves the delta, and records acceptance or a precise blocker.
 
-No silence means NO_DELTA. Missing, stale, or unverified reports have their own states and require a follow-up only when authorized and material. See [communication and return bus](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/COMMUNICATION_AND_RETURN_BUS.md).
+No silence means NO_DELTA. Missing, stale, or unverified reports have their own states and require a follow-up only when authorized and material. See [communication and return bus](COMMUNICATION_AND_RETURN_BUS.md).
 
-> Migration candidate: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/FEDERATED_AGENTIC_CONTINUITY.md). This composition projection becomes authoritative only after coordinated cutover; Source retains individual continuity and schema authority.
+> Lineage: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/FEDERATED_AGENTIC_CONTINUITY.md). The composition method belongs to Moon Agentic under the coordinated succession contract; Source retains individual continuity and schema authority.

@@ -118,5 +118,5 @@
       "license": "CC-BY-4.0"
     }
   ],
-  "migration": "Foundation candidate; imported docs adapted, schemas and fixtures read-only snapshots; origin bodies retain authority until cutover."
+  "migration": "Composition successor under coordinated origin manifest marker; imported docs adapted, schema/fixture bytes preserved, owner methods retain authority."
 }

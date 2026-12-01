@@ -18,4 +18,4 @@ Use only when two or more existing, authorized agentic organs need to coordinate
 
 The bootstrap is a template and does not install a service, create credentials, change a source, or initiate a dispatch.
 
-> Migration candidate: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/FEDERATION_BOOTSTRAP.md). This composition projection becomes authoritative only after coordinated cutover; Source retains individual continuity and schema authority.
+> Lineage: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/FEDERATION_BOOTSTRAP.md). The composition method belongs to Moon Agentic under the coordinated succession contract; Source retains individual continuity and schema authority.

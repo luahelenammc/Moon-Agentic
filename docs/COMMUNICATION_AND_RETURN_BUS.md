@@ -41,4 +41,4 @@ If connector A fails, the mission and checkpoint remain owned by their source. A
 
 Keep payloads at the minimum necessary. Use opaque source/workspace references in the bus, not copied restricted corpora. A schema-valid packet never grants permission or establishes a secure channel.
 
-> Migration candidate: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/COMMUNICATION_AND_RETURN_BUS.md). This composition projection becomes authoritative only after coordinated cutover; Source retains individual continuity and schema authority.
+> Lineage: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/COMMUNICATION_AND_RETURN_BUS.md). The composition method belongs to Moon Agentic under the coordinated succession contract; Source retains individual continuity and schema authority.

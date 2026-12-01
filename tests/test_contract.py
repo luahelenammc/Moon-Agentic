@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 import unittest
-from scripts.validate import validate,gate,load
+from scripts.validate import validate,gate,load,succession_ready
 class ContractTests(unittest.TestCase):
     def test_pins(self): self.assertTrue(validate())
     def test_missing_peer(self): self.assertEqual(gate(load("examples/composition.json")),"HOLD")
@@ -16,3 +16,9 @@ class ContractTests(unittest.TestCase):
     def test_missing_checkpoint(self):
         f=load("examples/composition.json"); f.update(compatibility="CONFIRMED",transport_observed=True,checkpoint_ref="")
         self.assertEqual(gate(f),"HOLD")
+
+    def test_succession_requires_both_markers(self):
+        m={'composition_succession':{'id':'moon-agentic-composition-succession/1'}}
+        self.assertFalse(succession_ready(m, {}))
+        self.assertFalse(succession_ready({}, m))
+        self.assertTrue(succession_ready(m, m))

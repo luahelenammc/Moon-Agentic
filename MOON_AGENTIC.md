@@ -6,7 +6,7 @@
 Version: 1.0.0-rc.1
 Project ID: federated-agentic-governance
 Contract: agentic-governance/1
-Status: foundation candidate; cutover requires accepted peer migration and compatibility receipt.
+Status: public release candidate; composition succession governed by the matching origin markers and [compatibility receipt](docs/COMPATIBILITY_RECEIPT.md).
 
 ## Purpose
 
@@ -29,6 +29,10 @@ Use fleet composition only if genuine plural or cross-runtime coordination requi
 - Recover the source checkpoint and stable work-unit cursor; reroute only with observed capability and separate authorization. Do not retry unverified external effects. NO_SOURCE_DELTA is not NO_ELIGIBLE_MISSION; missing report is neither.
 - The root pulls and independently verifies source/report revisions, evidence and disposition; accept, reject or hold. AOP reconciles liabilities separately. Aggregate metadata may report status without acquiring source, grant or execution authority.
 - Roll out bounded configuration changes individually, preserve unrelated concurrent state and manual pauses, obtain readback per agent, and reconcile or roll back. Distinguish design, dispatch, partial install, verified installation and observed effectiveness.
+
+## First use
+
+Use [START_HERE.md](START_HERE.md) and the [federation bootstrap](docs/FEDERATION_BOOTSTRAP.md). Verify the live origin manifests and the composition succession marker before dependent work. If either marker is absent or differs, retain the previous governing method and checkpoint; do not assume cutover or live compatibility.
 
 ## Modules
 

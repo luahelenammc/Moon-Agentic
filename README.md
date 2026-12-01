@@ -7,9 +7,9 @@
 
 Moon Agentic is a model-neutral reference architecture for persistent and recurring agents, recoverable work, bounded autonomy, cross-runtime coordination and accountable returns. It is the federated agentic extension of the Moon Source architecture; it has its own canonical composition method and independent release history.
 
-**Status:** 1.0.0-rc.1 foundation candidate. The existing Source and AOP organs remain authoritative until the coordinated migration is accepted. The shared contract remains `agentic-governance/1`.
+**Status:** 1.0.0-rc.1 public release candidate. The composition body resides here; coordinated succession is effective when both origin repositories publish the matching succession marker in their manifests. Until then, their existing rules remain in force. The shared contract remains `agentic-governance/1`.
 
-[Start here](START_HERE.md) · [Canonical method](MOON_AGENTIC.md) · [Architecture](ARCHITECTURE.md) · [Ecosystem](ECOSYSTEM.md) · [Migration](docs/MIGRATION_AND_COMPATIBILITY.md)
+[Start here](START_HERE.md) · [Canonical method](MOON_AGENTIC.md) · [Architecture](ARCHITECTURE.md) · [Ecosystem](ECOSYSTEM.md) · [Migration](docs/MIGRATION_AND_COMPATIBILITY.md) · [Compatibility receipt](docs/COMPATIBILITY_RECEIPT.md)
 
 ## Which method?
 

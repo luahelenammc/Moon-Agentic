@@ -48,4 +48,4 @@ This matrix records the evidence available for the Moon Source implementation br
 
 The full source validation workflow passed on the merged candidate; bilateral contract compatibility was confirmed by readback. No provider-level behavior, authorization enforcement, durable transport, notification, runtime installation, or longitudinal effectiveness was demonstrated.
 
-> Migration candidate: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/VALIDATION_MATRIX.md). This composition projection becomes authoritative only after coordinated cutover; Source retains individual continuity and schema authority.
+> Lineage: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/VALIDATION_MATRIX.md). The composition method belongs to Moon Agentic under the coordinated succession contract; Source retains individual continuity and schema authority.

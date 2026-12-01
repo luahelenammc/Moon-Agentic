@@ -8,3 +8,5 @@
 - Retain Source and AOP schema authority; import pinned snapshots.
 - Add composition method, offline tests, package builder and migration gates.
 - No live deployment, peer cutover, or effectiveness claim.
+
+- Coordinated succession contract and compatibility receipt; original schema ownership and standalone methods unchanged.
