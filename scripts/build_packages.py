@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse,hashlib,io,zipfile
 ROOT=Path(__file__).resolve().parents[1]
 def members():
-    roots=["README.md","START_HERE.md","MOON_AGENTIC.md","ARCHITECTURE.md","ECOSYSTEM.md","LICENSING.md","NOTICE","PUBLIC_BOUNDARY.md","PROVENANCE.json","CHANGELOG.md","REUSE.toml"]
+    roots=["README.md","START_HERE.md","MOON_AGENTIC.md","ARCHITECTURE.md","ECOSYSTEM.md","LICENSING.md","NOTICE","PUBLIC_BOUNDARY.md","PROVENANCE.json","CHANGELOG.md","REUSE.toml","scripts/collective_reference.py"]
     return sorted(roots+[p.relative_to(ROOT).as_posix() for d in ("docs","contracts","registry","examples","LICENSES") for p in (ROOT/d).rglob("*") if p.is_file()])
 def build(skill=False):
     b=io.BytesIO()

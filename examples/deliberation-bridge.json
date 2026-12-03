@@ -1,0 +1,19 @@
+{
+  "contract": "deliberation-receipt/1",
+  "receipt_ref": "synthetic:receipt/1",
+  "round_id": "synthetic-service-review",
+  "revision": 1,
+  "work_id": "compare-logs",
+  "decision": "unresolved",
+  "candidate_work_ids": [
+    "compare-logs"
+  ],
+  "peer_compatibility": "UNVERIFIED",
+  "mandate_ref": null,
+  "source_revision": "synthetic:service-spec@1",
+  "origin_root_ref": "synthetic:root",
+  "transport_observed": false,
+  "realization": "delegated",
+  "execution_ref": null,
+  "disposition": "HOLD"
+}

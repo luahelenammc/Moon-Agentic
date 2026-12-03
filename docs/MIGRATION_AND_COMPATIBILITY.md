@@ -18,3 +18,7 @@ If a peer is unavailable, hold only dependent work; if a hash or contract differ
 - [LUAHELENA #113](https://github.com/luahelenammc/LUAHELENA/pull/113): professional website projections.
 
 These PRs form the coordinated review set. The Source and AOP manifests carry the succession marker when accepted. The [compatibility receipt](COMPATIBILITY_RECEIPT.md) records the bounded contract observation. Downstream atlas/site projections describe the same release candidate and must not be confused with an installed runtime.
+
+## 1.1 collective extension
+
+Additive methods and local structural reference gates leave agentic-governance/1 and the three imported schema bytes unchanged. The optional PRISMA receipt is separately versioned; without accepted compatible readback, hold dependent action. No new cross-repository succession marker is required for standalone use.

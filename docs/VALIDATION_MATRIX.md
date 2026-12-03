@@ -49,3 +49,7 @@ This matrix records the evidence available for the Moon Source implementation br
 The full source validation workflow passed on the merged candidate; bilateral contract compatibility was confirmed by readback. No provider-level behavior, authorization enforcement, durable transport, notification, runtime installation, or longitudinal effectiveness was demonstrated.
 
 > Lineage: derived from [Moon Source origin](https://github.com/luahelenammc/Moon-Source/blob/21d8582dad1a85e04a8d5ed86153d104db2287b0/agentic/VALIDATION_MATRIX.md). The composition method belongs to Moon Agentic under the coordinated succession contract; Source retains individual continuity and schema authority.
+
+## Collective extension
+
+See [collective validation](COLLECTIVE_VALIDATION.md) and `tests/test_collective_reference.py`. Previous PASS statements apply only to their recorded baseline. Host-dependent gates remain NOT_RUN.
