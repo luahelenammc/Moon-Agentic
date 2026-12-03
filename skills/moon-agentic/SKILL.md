@@ -6,3 +6,5 @@ description: Coordinate persistent or cross-runtime AI agents with bounded manda
 # Moon Agentic
 
 Read `references/MOON_AGENTIC.md` and `references/START_HERE.md` in this package. Use its composition method only for genuine coordination. Resolve governing source and AOP resource authority independently; use the smallest authorized mission, require actual transport, recover the checkpoint and return evidence to the originating root. If peers are unavailable or incompatible, hold dependent work only. The bundled contracts are snapshots, not live permission or provider state. No skill installation activates a schedule.
+
+For contextual real teams read `references/docs/ADAPTIVE_AGENT_FORMATION.md`; for PRISMA candidate work read `references/docs/PRISMA_DELIBERATION_ADAPTER.md`. Distinguish simulation, delegated, persistent and adaptive ecology; no simulated role proves host execution. Review lifecycle, governance and causal feedback only when needed.

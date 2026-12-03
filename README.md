@@ -7,7 +7,7 @@
 
 Moon Agentic is a model-neutral reference architecture for persistent and recurring agents, recoverable work, bounded autonomy, cross-runtime coordination and accountable returns. It is the federated agentic extension of the Moon Source architecture; it has its own canonical composition method and independent release history.
 
-**Status:** 1.0.0-rc.1 public release candidate. The composition body resides here; coordinated succession is effective when both origin repositories publish the matching succession marker in their manifests. Until then, their existing rules remain in force. The shared contract remains `agentic-governance/1`.
+**Status:** 1.1.0-rc.1 public release candidate. The composition body resides here; coordinated succession is effective when both origin repositories publish the matching succession marker in their manifests. Until then, their existing rules remain in force. The shared contract remains `agentic-governance/1`.
 
 [Start here](START_HERE.md) · [Canonical method](MOON_AGENTIC.md) · [Architecture](ARCHITECTURE.md) · [Ecosystem](ECOSYSTEM.md) · [Migration](docs/MIGRATION_AND_COMPATIBILITY.md) · [Compatibility receipt](docs/COMPATIBILITY_RECEIPT.md)
 
@@ -28,3 +28,7 @@ Use the smallest sufficient method. No compulsory stack. Neither a registry nor 
 ## Authorship
 
 Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion. See [licensing](LICENSING.md), [public boundary](PUBLIC_BOUNDARY.md) and [provenance](PROVENANCE.json).
+
+## Adaptive collective agency
+
+Form a task-specific team, govern mandate and lifecycle, and track verified causal feedback without assuming persistent agents exist. [Formation](docs/ADAPTIVE_AGENT_FORMATION.md) · [Collective governance](docs/COLLECTIVE_GOVERNANCE.md) · [Causal state](docs/CAUSAL_STATE_AND_FEEDBACK.md) · [Optional PRISMA deliberation bridge](docs/PRISMA_DELIBERATION_ADAPTER.md). The latter is candidate-only until compatible accepted peer readback.

@@ -14,3 +14,5 @@ Five independently usable public architectures, three forming a closely integrat
 | [PRISMA](https://github.com/luahelenammc/PRISMA) | Perspective and persona exploration |
 
 Integration is methodological and contract-versioned; it is not mandatory runtime coupling, shared permission, or transfer of release authority. See the [Cortex atlas](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md). The atlas is a discovery projection; use the live origin manifests to verify coordinated succession.
+
+PRISMA supplies deliberative candidate semantics; Moon Agentic maps eligible work to bounded collective composition through the [optional bridge](docs/PRISMA_DELIBERATION_ADAPTER.md). No mandatory dependency; AOP and Source retain routing and schema authority.

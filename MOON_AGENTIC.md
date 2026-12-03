@@ -3,7 +3,7 @@
 
 # Moon Agentic — federated agentic architecture
 
-Version: 1.0.0-rc.1
+Version: 1.1.0-rc.1
 Project ID: federated-agentic-governance
 Contract: agentic-governance/1
 Status: public release candidate; composition succession governed by the matching origin markers and [compatibility receipt](docs/COMPATIBILITY_RECEIPT.md).
@@ -41,3 +41,7 @@ Use [START_HERE.md](START_HERE.md) and the [federation bootstrap](docs/FEDERATIO
 ## Claims
 
 Documentation and deterministic structural reference checks only. No hosted scheduler, live fleet, automatic cross-repo writes, provider integration, authentication, hard enforcement, savings, persistent consciousness or longitudinal effectiveness is claimed.
+
+## Adaptive collective agency
+
+Extend federation only when contextual team formation, lifecycle, collective governance or causal feedback materially helps. See [formation and realization](docs/ADAPTIVE_AGENT_FORMATION.md), [lifecycle](docs/AGENT_LIFECYCLE_INTELLIGENCE.md), [collective governance](docs/COLLECTIVE_GOVERNANCE.md), [causal feedback](docs/CAUSAL_STATE_AND_FEEDBACK.md), and the optional [PRISMA adapter](docs/PRISMA_DELIBERATION_ADAPTER.md). These methods govern proposals and composition; existing host, Source and AOP gates remain sovereign. [Validation](docs/COLLECTIVE_VALIDATION.md) separates reference checks from host proofs.

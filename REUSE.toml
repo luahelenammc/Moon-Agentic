@@ -1,7 +1,7 @@
 version = 1
 
 [[annotations]]
-path = ["*.md", "**/*.md", "NOTICE", "PROVENANCE.json", "registry/*.json", "contracts/composition.schema.json", "examples/composition.json", "contracts/imports/resource-grant.schema.json", "examples/imported/synthetic-pool.json", "downloads/*", "REUSE.toml", ".gitignore"]
+path = ["*.md", "**/*.md", "NOTICE", "PROVENANCE.json", "registry/*.json", "contracts/composition.schema.json", "examples/composition.json", "examples/deliberation-bridge.json", "contracts/imports/resource-grant.schema.json", "examples/imported/synthetic-pool.json", "downloads/*", "REUSE.toml", ".gitignore"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Lua Helena Moon Martins Cardoso (Moon)"
 SPDX-License-Identifier = "CC-BY-4.0"

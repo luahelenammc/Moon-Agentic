@@ -13,3 +13,5 @@ Choose a real task that involves at least two authorized agents or runtimes and 
 6. Record the actual outcome, reconcile liabilities with the resource owner, retain or advance the cursor only under the continuity contract, and distinguish blocked from no delta.
 
 Start with [synthetic fixtures](examples/README.md); do not grant mutation or schedules in a first trial. See [canonical method](MOON_AGENTIC.md).
+
+For a context-specific real team start with [adaptive formation](docs/ADAPTIVE_AGENT_FORMATION.md); for a simulated debate use PRISMA. If a candidate deliberation needs real investigation, use the [optional bridge](docs/PRISMA_DELIBERATION_ADAPTER.md) only after compatible peer readback and separate authorization.

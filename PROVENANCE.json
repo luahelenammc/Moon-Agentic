@@ -118,5 +118,15 @@
       "license": "CC-BY-4.0"
     }
   ],
-  "migration": "Composition successor under coordinated origin manifest marker; imported docs adapted, schema/fixture bytes preserved, owner methods retain authority."
+  "migration": "Composition successor under coordinated origin manifest marker; imported docs adapted, schema/fixture bytes preserved, owner methods retain authority.",
+  "collective_extension": {
+    "origin": "Authorial experimentation in contextual deliberation and multi-agent governance; generalized methods only, no private source content",
+    "peer_candidate": {
+      "repository": "luahelenammc/PRISMA",
+      "commit": "31cba376c8c8756abeb87b365ea742e3038b28da",
+      "contract": "deliberation-receipt/1",
+      "status": "candidate_review"
+    },
+    "boundary": "No third-party code imported; Source and AOP pins preserved"
+  }
 }

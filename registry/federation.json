@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "project_id": "federated-agentic-governance",
   "organ_id": "moon-agentic.federation",
-  "version": "1.0.0-rc.1",
+  "version": "1.1.0-rc.1",
   "contract_versions": [
     "agentic-governance/1"
   ],
@@ -72,5 +72,14 @@
     ],
     "receipt": "docs/COMPATIBILITY_RECEIPT.md",
     "preserve_standalone": true
+  },
+  "optional_deliberation_adapter": {
+    "contract": "deliberation-receipt/1",
+    "authority": "PRISMA",
+    "repository": "luahelenammc/PRISMA",
+    "canonical_path": "docs/DELIBERATION_RECEIPT.md",
+    "adapter_path": "docs/PRISMA_DELIBERATION_ADAPTER.md",
+    "activation": "accepted_compatible_peer_readback_and_independent_authorization",
+    "fallback": "hold_dependent_action_only"
   }
 }
