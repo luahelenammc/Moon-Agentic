@@ -6,6 +6,7 @@ def load(p): return json.loads((ROOT/p).read_text(encoding="utf-8"))
 def validate():
     m=load("registry/federation.json")
     assert m["project_id"]=="federated-agentic-governance"
+    assert m["version"]=="1.2.0-rc.1"
     assert m["contract_versions"]==["agentic-governance/1"]
     assert m["compatibility_status"]=="PARTIAL"
     assert m["succession"]["id"]=="moon-agentic-composition-succession/1"
@@ -21,6 +22,13 @@ def validate():
     f=load("examples/composition.json")
     assert not f["transport_observed"] and f["disposition"]=="HOLD"
     assert gate(f)=="HOLD"
+    formation=(ROOT/"docs/ADAPTIVE_AGENT_FORMATION.md").read_text(encoding="utf-8")
+    continuity=(ROOT/"docs/FEDERATED_CONTINUITY.md").read_text(encoding="utf-8")
+    assert "Episodic executor" in formation and "does not make the executor persistent" in formation
+    assert "event_received` → `event_eligible` → `mission_admitted` → `action_authorized" in continuity
+    assert "creates no webhook" in continuity
+    root=(ROOT/"MOON_AGENTIC.md").read_text(encoding="utf-8")
+    assert "Version: 1.2.0-rc.1" in root and "episodic executor" in root
     return True
 def gate(record):
     # Structural reference gate, never authorizes dispatch.

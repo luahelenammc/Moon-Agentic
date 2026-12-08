@@ -22,3 +22,7 @@ These PRs form the coordinated review set. The Source and AOP manifests carry th
 ## 1.1 collective extension
 
 Additive methods and local structural reference gates leave agentic-governance/1 and the three imported schema bytes unchanged. The optional PRISMA receipt is separately versioned; without accepted compatible readback, hold dependent action. No new cross-repository succession marker is required for standalone use.
+
+## 1.2.0-rc.1 temporal-role clarification
+
+This stacked candidate depends on the open 1.1.0-rc.1 PR. It formalizes mission-bounded episodic execution and observed persistent coordination as optional role geometry, and makes event admission distinct from external-action authorization. It keeps `agentic-governance/1`, all imported Source/AOP schemas and the existing registry/transport authority unchanged. The PR stack does not activate composition succession or claim a live persistent runtime.

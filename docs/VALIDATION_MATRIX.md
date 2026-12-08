@@ -53,3 +53,18 @@ The full source validation workflow passed on the merged candidate; bilateral co
 ## Collective extension
 
 See [collective validation](COLLECTIVE_VALIDATION.md) and `tests/test_collective_reference.py`. Previous PASS statements apply only to their recorded baseline. Host-dependent gates remain NOT_RUN.
+
+## 1.2.0-rc.1 stacked candidate
+
+The candidate is stacked on open PR #1. Its new checks are structural and synthetic; they do not prove a live transport, persistent host or event consumer.
+
+| Delta | Result | Evidence and boundary |
+|---|---|---|
+| MA-01 role/time-scale separation | PASS — structural | `test_episodic_and_persistent_roles_remain_orthogonal`; labels do not create identities, permissions or host persistence. |
+| MA-02 bounded persistent-to-episodic delegation | PASS — structural | `test_delegation_state_does_not_replace_acceptance`; documentation preserves READY/QUEUED without transport evidence and originating-root acceptance. No dispatch was attempted. |
+| MA-03 mission continuity binding | NO_DELTA | Existing Source envelope, registry, checkpoint and return bus remain authoritative; no second registry or schema field was added. |
+| MA-04 event admission and replay boundary | PASS — structural | `test_event_admission_is_separate_from_external_authority`; event stage separation, pause/revocation and dedup are documented. No webhook, schedule or event consumer was created. |
+| MA-05 causal return and feedback | NO_DELTA | Existing causal-state module and its synthetic gate remain unchanged; no longitudinal effect is claimed. |
+| MA-06 cross-runtime accountability | NO_DELTA | Existing accountability, configuration/readback and return contracts remain unchanged; no installation or runtime was performed. |
+
+Candidate commands executed after the delta: `python scripts/validate.py` — PASS; `python -m unittest discover -s tests -v` — PASS, 20 tests; `python scripts/build_packages.py --check` — PASS. The method and skill ZIPs and `downloads/SHA256SUMS` were regenerated; hashes are in the checksummed manifest. These are local tests of the hydrated PR #1 snapshot plus this candidate delta, not a GitHub Actions result.

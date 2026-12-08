@@ -119,6 +119,12 @@
     }
   ],
   "migration": "Composition successor under coordinated origin manifest marker; imported docs adapted, schema/fixture bytes preserved, owner methods retain authority.",
+  "candidate_release": {
+    "version": "1.2.0-rc.1",
+    "status": "stacked_candidate",
+    "depends_on": "open PR #1 (1.1.0-rc.1)",
+    "contract_version": "agentic-governance/1"
+  },
   "collective_extension": {
     "origin": "Authorial experimentation in contextual deliberation and multi-agent governance; generalized methods only, no private source content",
     "peer_candidate": {

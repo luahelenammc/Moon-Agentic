@@ -20,3 +20,17 @@ Optional fleet composition extension. Form a team from the problem rather than f
 - adaptive_ecology: persistent, authorized cycles with observed consequences affecting later decisions; requires causal-state evidence, not merely a scheduler.
 
 These are not consciousness or quality rankings. Hybrid work must label each branch separately. Without host support, report an unavailable realization or prepare a candidate only; do not silently replace required actual work with simulation. See [lifecycle](AGENT_LIFECYCLE_INTELLIGENCE.md) and [governance](COLLECTIVE_GOVERNANCE.md).
+
+## Temporal and functional role geometry
+
+Time scale and function are orthogonal to the four realization classes above. Use these optional role labels only to clarify ownership; they are not agent identities, model types, lifecycle states or permissions:
+
+- **Deliberative control:** frames alternatives and decision criteria; it does not become the execution owner by producing a conclusion.
+- **Persistent coordinator:** carries an authorized longitudinal responsibility across observed runs and routes bounded missions through an existing transport.
+- **Episodic executor:** accepts a finite, mission-bounded unit of work and returns its evidence and unresolved limits.
+- **Persistent specialist:** supplies a continuing domain capability under its own mandate and pause/revocation controls.
+- **Resource governance:** observes or proposes within AOP's existing resource contract; it is not a second ledger writer.
+
+An episodic executor may run inside a persistent agent's mission, but the assignment does not make the executor persistent. A persistent label is operationally supported only by observed stable identity, authorized transport, recoverable state, valid mandate and readback across runs. The originating Control Root remains acceptance owner. Reuse the Source envelope, registry, checkpoint and return bus; do not add a second mission registry or alter imported Source/AOP schemas for these labels.
+
+Record mission, message, attempt, host-task and checkpoint references separately when the existing envelope or a documented sidecar supports them. READY/QUEUED is the maximum state without transport evidence; a reported RUNNING state does not prove an effect. A change of mission requires an explicit supersession relation. These rules describe a candidate method and do not create a dispatcher or persistent host runtime.
