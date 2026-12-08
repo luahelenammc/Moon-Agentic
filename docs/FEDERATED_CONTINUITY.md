@@ -31,6 +31,10 @@ A trigger binding describes the mechanism observed for a run: manual, authorized
 
 If the AOP peer is absent, stale, or contract-incompatible, the Source organ remains independently usable. Mark the federated dependency PEER_UNAVAILABLE or CONTRACT_INCOMPATIBLE; retain checkpoints, receipts, and pending packets, and block only the dependent step.
 
+## Event admission boundary
+
+For an existing authorized event mechanism, distinguish `event_received` → `event_eligible` → `mission_admitted` → `action_authorized`. Deduplicate replay by source-event identity and stable work-unit key; tolerate delayed or out-of-order delivery without repeating an effect. Exclude the agent's own administrative notifications when they would create a loop. Pause, revocation and the human mandate gate take precedence. Event classification does not authorize a reply, publication or source mutation. If an external effect may already have occurred, reconcile it before retrying. This is a reference boundary only; it creates no webhook, scheduler, polling loop or event consumer.
+
 ## 5. Receipt and acceptance
 
 Return an idempotent receipt linked to the mission, source revision, checkpoint, and evidence class. Keep executor claim, provider readback, independent readback, and synthetic test evidence distinguishable. A receipt reports a state; it does not accept its own work. The originating Control Root performs postflight, compares actual source and workspace revisions, resolves the delta, and records acceptance or a precise blocker.

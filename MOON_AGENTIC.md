@@ -3,10 +3,10 @@
 
 # Moon Agentic — federated agentic architecture
 
-Version: 1.1.0-rc.1
+Version: 1.2.0-rc.1
 Project ID: federated-agentic-governance
 Contract: agentic-governance/1
-Status: public release candidate; composition succession governed by the matching origin markers and [compatibility receipt](docs/COMPATIBILITY_RECEIPT.md).
+Status: stacked public release candidate; depends on open PR #1 (1.1.0-rc.1). Composition succession remains governed by the matching origin markers and [compatibility receipt](docs/COMPATIBILITY_RECEIPT.md).
 
 ## Purpose
 
@@ -26,6 +26,7 @@ Use fleet composition only if genuine plural or cross-runtime coordination requi
 - Prepare an idempotent envelope with stable message and correlation IDs, mandate, source revision, expiry, privacy, trigger and optional resource reference; no packet authenticates its sender or creates a trigger.
 - AOP evaluates route and conditional resource admission. Only the acknowledged pool writer grants resources. No double-counted commitments, invented backlog or spending to maximize utilization. Paused agents stay paused.
 - Use actual authorized transport; distinguish READY, HOLD, DISPATCHED, ACK, RUNNING, RETURNED, ACCEPTED/CLOSED, BLOCKED, CANCELLED and EXPIRED. Replay never repeats effects. Changed mission receives a new message ID and a supersession reference.
+- A persistent coordinator may hand a bounded mission to an episodic executor; the originating Control Root retains acceptance. Roles and time scale describe function, not identity, authorization or host persistence.
 - Recover the source checkpoint and stable work-unit cursor; reroute only with observed capability and separate authorization. Do not retry unverified external effects. NO_SOURCE_DELTA is not NO_ELIGIBLE_MISSION; missing report is neither.
 - The root pulls and independently verifies source/report revisions, evidence and disposition; accept, reject or hold. AOP reconciles liabilities separately. Aggregate metadata may report status without acquiring source, grant or execution authority.
 - Roll out bounded configuration changes individually, preserve unrelated concurrent state and manual pauses, obtain readback per agent, and reconcile or roll back. Distinguish design, dispatch, partial install, verified installation and observed effectiveness.
@@ -37,6 +38,10 @@ Use [START_HERE.md](START_HERE.md) and the [federation bootstrap](docs/FEDERATIO
 ## Modules
 
 [Registry and continuity](docs/FEDERATED_CONTINUITY.md) · [Communication and return bus](docs/COMMUNICATION_AND_RETURN_BUS.md) · [Accountability and rollout](docs/ACCOUNTABILITY_AND_CONFIGURATION.md) · [Resource and routing interface](docs/RESOURCE_INTERFACE.md) · [Bootstrap](docs/FEDERATION_BOOTSTRAP.md) · [Validation](docs/VALIDATION_MATRIX.md).
+
+## Temporal and role geometry
+
+An **episodic** assignment is bounded to a mission or run. A **persistent** role is a longitudinal responsibility; it is operationally persistent only when a stable identity, authorized transport, recoverable state, valid mandate and readback are observed across runs. Time scale is orthogonal to realization class, model, host identity and lifecycle. Neither a role label nor a registry entry creates an agent, memory, schedule, permission or grant. See [adaptive agent formation](docs/ADAPTIVE_AGENT_FORMATION.md).
 
 ## Claims
 

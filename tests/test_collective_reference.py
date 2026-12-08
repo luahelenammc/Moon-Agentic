@@ -33,3 +33,23 @@ class CollectiveTests(unittest.TestCase):
         self.assertEqual(feedback_gate(record), "NOT_DEMONSTRATED")
         record["later_decision_changed"] = True
         self.assertEqual(feedback_gate(record), "REQUIRES_INDEPENDENT_VERIFICATION")
+
+    def test_episodic_and_persistent_roles_remain_orthogonal(self):
+        text = (ROOT / "docs/ADAPTIVE_AGENT_FORMATION.md").read_text(encoding="utf-8")
+        for marker in ("Persistent coordinator", "Episodic executor", "orthogonal", "does not make the executor persistent", "do not create a dispatcher"):
+            with self.subTest(marker=marker):
+                self.assertIn(marker, text)
+
+    def test_event_admission_is_separate_from_external_authority(self):
+        text = (ROOT / "docs/FEDERATED_CONTINUITY.md").read_text(encoding="utf-8")
+        self.assertIn("event_received` → `event_eligible` → `mission_admitted` → `action_authorized", text)
+        self.assertIn("Deduplicate replay", text)
+        self.assertIn("Pause, revocation", text)
+        self.assertIn("creates no webhook", text)
+
+    def test_delegation_state_does_not_replace_acceptance(self):
+        method = (ROOT / "MOON_AGENTIC.md").read_text(encoding="utf-8")
+        formation = (ROOT / "docs/ADAPTIVE_AGENT_FORMATION.md").read_text(encoding="utf-8")
+        self.assertIn("originating Control Root retains acceptance", method)
+        self.assertIn("READY/QUEUED is the maximum state without transport evidence", formation)
+        self.assertIn("reported RUNNING state does not prove an effect", formation)

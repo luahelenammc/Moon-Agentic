@@ -22,3 +22,9 @@ class ContractTests(unittest.TestCase):
         self.assertFalse(succession_ready(m, {}))
         self.assertFalse(succession_ready({}, m))
         self.assertTrue(succession_ready(m, m))
+
+    def test_stacked_candidate_keeps_shared_contract_version(self):
+        manifest=load("registry/federation.json")
+        self.assertEqual(manifest["version"],"1.2.0-rc.1")
+        self.assertEqual(manifest["contract_versions"],["agentic-governance/1"])
+        self.assertEqual(manifest["compatibility_status"],"PARTIAL")
